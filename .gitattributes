@@ -1,0 +1,4 @@
+* text=auto eol=lf
+src/order.json -text
+*.pdf binary
+*.png binary
